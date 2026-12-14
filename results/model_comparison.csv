@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,hate_f1
+Complement Naive Bayes,0.8622,0.6628,0.3095
+Logistic Regression (balanced),0.8842,0.7356,0.4157
+Linear SVM (balanced),0.8985,0.741,0.4173

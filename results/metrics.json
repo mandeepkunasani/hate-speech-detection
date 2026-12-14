@@ -1,0 +1,37 @@
+{
+  "best_model": "Linear SVM (balanced)",
+  "test_size": 4957,
+  "report": {
+    "Hate speech": {
+      "precision": 0.45121951219512196,
+      "recall": 0.3881118881118881,
+      "f1-score": 0.41729323308270677,
+      "support": 286.0
+    },
+    "Offensive": {
+      "precision": 0.9423026488329399,
+      "recall": 0.9361646690984888,
+      "f1-score": 0.9392236308979218,
+      "support": 3838.0
+    },
+    "Neither": {
+      "precision": 0.8351893095768375,
+      "recall": 0.9003601440576231,
+      "f1-score": 0.8665511265164645,
+      "support": 833.0
+    },
+    "accuracy": 0.8985273350817027,
+    "macro avg": {
+      "precision": 0.7429038235349665,
+      "recall": 0.7415455670893333,
+      "f1-score": 0.741022663499031,
+      "support": 4957.0
+    },
+    "weighted avg": {
+      "precision": 0.8959691429465672,
+      "recall": 0.8985273350817027,
+      "f1-score": 0.8968979722485562,
+      "support": 4957.0
+    }
+  }
+}
